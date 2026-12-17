@@ -34,4 +34,3 @@ jobs:
 
       - name: Run tests with coverage
         run: pytest --cov=src --cov-fail-under=80
-run: pytest --cov=src --cov-fail-under=80
